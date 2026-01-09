@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)file:///Users/dabro/Downloads/bohemian_anniversary_invite-12.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piotr + Lannee's 10 Year Anniversary &amp; Zen's 1st Birthday Celebration</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Montserrat:wght@300;400&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #d4e3d0 0%, #c5d4c0 50%, #b0c4a8 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .brochure-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fefdfb;
+            border-radius: 8px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+        
+        .section {
+            padding: 60px 50px;
+            position: relative;
+            border-bottom: 1px solid rgba(74, 107, 74, 0.15);
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+        }
+        
+        .floral-corner {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            opacity: 0.08;
+        }
+        
+        .floral-corner.top-left {
+            top: 0;
+            left: 0;
+            background: radial-gradient(circle at top left, #4a6b4a 0%, transparent 70%);
+        }
+        
+        .floral-corner.bottom-right {
+            bottom: 0;
+            right: 0;
+            background: radial-gradient(circle at bottom right, #5a7b5a 0%, transparent 70%);
+        }
+        
+        .header-section {
+            text-align: center;
+            animation: fadeInDown 1s ease-out;
+        }
+        
+        .decorative-line {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #4a6b4a, transparent);
+            margin: 20px auto;
+        }
+        
+        .small-text {
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #3d5a3d;
+            font-weight: 300;
+        }
+        
+        .names {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 48px;
+            font-weight: 300;
+            color: #2d4a2d;
+            margin: 15px 0;
+            font-style: italic;
+        }
+        
+        .ampersand {
+            font-size: 36px;
+            opacity: 0.7;
+            margin: 0 10px;
+        }
+        
+        .tagline {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            color: #3d5a3d;
+            font-style: italic;
+            line-height: 1.6;
+            margin: 25px 0;
+        }
+        
+        .details-section {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .detail-item {
+            margin: 20px 0;
+        }
+        
+        .detail-label {
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #4a6b4a;
+            margin-bottom: 8px;
+        }
+        
+        .detail-value {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            color: #2d4a2d;
+        }
+        
+        .location-name {
+            font-size: 20px;
+        }
+        
+        .message {
+            text-align: center;
+            margin: 40px 0;
+            padding: 30px 20px;
+            background: rgba(74, 107, 74, 0.08);
+            border-radius: 4px;
+        }
+        
+        .message-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #3d5a3d;
+            font-style: italic;
+        }
+        
+        .rsvp-section {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(74, 107, 74, 0.2);
+        }
+        
+        .rsvp-text {
+            font-size: 13px;
+            color: #3d5a3d;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        
+        .rsvp-button {
+            display: inline-block;
+            padding: 14px 40px;
+            background: linear-gradient(135deg, #4a6b4a 0%, #3d5a3d 100%);
+            color: #fefdfb;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(61, 90, 61, 0.3);
+        }
+        
+        .rsvp-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(61, 90, 61, 0.4);
+        }
+        
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            color: #2d4a2d;
+            text-align: center;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #3d5a3d;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        
+        .collapsible-header {
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .collapsible-header:hover {
+            opacity: 0.7;
+        }
+        
+        .collapsible-icon {
+            font-size: 24px;
+            transition: transform 0.3s ease;
+        }
+        
+        .collapsible-icon.open {
+            transform: rotate(180deg);
+        }
+        
+        .collapsible-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+        }
+        
+        .collapsible-content.open {
+            max-height: 10000px;
+        }
+        
+        .info-grid {
+            display: grid;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .info-card {
+            background: rgba(74, 107, 74, 0.05);
+            padding: 25px;
+            border-radius: 6px;
+            border-left: 3px solid #4a6b4a;
+            transition: all 0.3s ease;
+        }
+        
+        .info-card:hover {
+            background: rgba(74, 107, 74, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .info-card-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            color: #2d4a2d;
+            margin-bottom: 8px;
+        }
+        
+        .info-card-details {
+            font-size: 14px;
+            color: #3d5a3d;
+            line-height: 1.6;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 12px;
+            color: #4a6b4a;
+            font-style: italic;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .section {
+                padding: 40px 25px;
+            }
+            
+            .names {
+                font-size: 36px;
+            }
+            
+            .tagline {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+            
+            .detail-value {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="brochure-container">
+        <!-- INVITATION SECTION -->
+        <div class="section header-section">
+            <div class="floral-corner top-left"></div>
+            <div class="small-text">Join Us For</div>
+            <div class="decorative-line"></div>
+            <h1 class="names">
+                A Celebration of Love
+            </h1>
+            <div class="decorative-line"></div>
+            <div class="tagline">
+                Piotr and Lannee's 10 Year Anniversary<br>
+                Zen's 1st Birthday
+            </div>
+            
+            <div class="message">
+                <p class="message-text">
+                    A Decade of Love<br>
+                    A Year of Life<br>
+                    A Lifetime of Joy
+                </p>
+                <p style="margin-top: 25px; font-size: 15px; line-height: 1.7;">
+                    We would be so delighted to have you join us as we make our union official on the day of our 10-year anniversary and Zen's 1st birthday!
+                    <br><br>
+                    Memorial Day seems to be when the most important things happen in our lives...<br><br>
+                    When we met in 2016<br>
+                    When we met Zen in 2025<br><br>
+                    ...so it's meaningful for us to hold this celebration on Memorial Day.
+                </p>
+            </div>
+            
+            <div class="details-section">
+                <div class="detail-item">
+                    <div class="detail-label">Date</div>
+                    <div class="detail-value">Monday, May 25th, 2026</div>
+                </div>
+                
+                <div class="decorative-line"></div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">Time</div>
+                    <div class="detail-value">4:00 PM</div>
+                </div>
+                
+                <div class="decorative-line"></div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">Location</div>
+                    <div class="detail-value location-name">Juniper Preserve Resort</div>
+                    <div class="detail-value" style="font-size: 18px; margin-top: 5px;">65600 Pronghorn Club Dr. <br>Bend, Oregon</div>
+                    <div style="font-size: 14px; margin-top: 15px; color: #3d5a3d;">
+                        <strong>Combined ceremony &amp; reception</strong>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin: 40px 0; padding: 25px; background: rgba(74, 107, 74, 0.08); border-radius: 6px;">
+                <div style="font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #4a6b4a; margin-bottom: 10px;">Attire</div>
+                <div style="font-size: 14px; color: #3d5a3d; line-height: 1.8;">
+                    <strong>Dress to Impress</strong><br>
+                    The event will be outdoors and temperatures can reach 50 degrees. <br>There will be fire lamps throughout but dress warmly or bring a jacket for extra comfort. <br> <br> Please be informed that the event will take place on natural sandy, dusty grounds, thus, be mindful of your footwear.  Closed toe shoes, clunky heels, or flat shoes are recommended.
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin: 30px 0; padding: 25px; background: rgba(74, 107, 74, 0.08); border-radius: 6px;">
+                <div style="font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #4a6b4a; margin-bottom: 10px;">Getting There</div>
+                <div style="font-size: 14px; color: #3d5a3d; line-height: 1.8;">
+                    <strong>Airports:</strong><br>
+                    Redmond Municipal (RDM) - 25 minute ride to Bend, OR<br>
+                    Portland International (PDX) - 3 hour scenic drive to Bend, OR
+                    <br><br>
+                    <strong>Parking:</strong><br>
+                    There will be free onsite parking when you arrive.<br>
+                    Once parked, please meet at the Juniper Preserve Resort Lodge and look for signs to be transported to our event space by the event team.
+                </div>
+            </div>
+        </div>
+        
+        <!-- RSVP SECTION -->
+        <div class="section">
+                            <p style="font-size: 16px; color: #3d5a3d; margin-bottom: 20px; letter-spacing: 1px; text-align: center;">Please honor us <br>with your presence. <br><br> Kindly RSVP by March 30th. </p>
+                <div style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
+                    <a href="mailto:lanneeek@gmail.com?subject=RSVP%20-%20Piotr%20and%20Lannee%2010%20Year%20Celebration&amp;body=Hi%20Piotr%20and%20Lannee,%0D%0A%0D%0A%20I%20will/will%20not%20be%20attending.%0D%0A%0D%0A[If%20you%20will%20be%20attending,%20please%20let%20us%20know%20if%20you%27ll%20be%20needing%20shuttle%20transportation%20and%20let%20us%20know%20if%20you%20have%20any%20questions%20at%20all.]%0D%0A%0D%0A" class="rsvp-button">RSVP via email</a>
+                    
+                    <a href="tel:714-933-5231" class="rsvp-button">RSVP by call/text <br> Lannee (714)933-5231</a>
+                    
+                    <a href="tel:773-432-5099" class="rsvp-button">RSVP by call/text <br> Piotr (773)432-5099</a>
+                </div>
+                
+                <div style="margin-top: 40px; text-align: center; font-size: 17px; color: #4a6b4a; font-style: italic;">
+                    With love, <br>Piotr, Lannee &amp; Zen
+                </div>
+        </div>
+        
+        <!-- WHERE TO STAY SECTION -->
+        <div class="section">
+            <h2 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 36px; color: #2d4a2d; text-align: center; margin-bottom: 15px; font-style: italic;">Where to Stay</h2>
+            <div class="decorative-line"></div>
+            <p class="section-subtitle">We've curated a list of wonderful accommodations in Bend to make your stay comfortable and memorable.</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-card-title">Juniper Preserve Golf &amp; Wellness Resort</div>
+                    <div class="info-card-details">
+                        A 25-minute drive from the heart of Bend, our celebration event venue offers beautiful on-site accommodations surrounded by nature. Perfect for those who want to stay close to the celebration and enjoy the resort amenities.
+                        <br><br>
+                        <strong>Lodge Hotel Rooms:</strong> <br>$217-$230 per night with discount code <br><br>
+                        <strong>Vacation Rentals:</strong> 
+			<br>2 BR from $480/night
+			<br>3 BR from$610/night
+			<br>4 BR from $848/night
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px;">
+                <h3 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 26px; color: #2d4a2d; margin-bottom: 20px; text-align: center; font-style: italic;">Other Areas to Stay</h3>
+                <p style="text-align: center; font-size: 14px; color: #3d5a3d; margin-bottom: 30px;">Consider a hotel or a short-term rental in these neighborhoods:</p>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-title">Downtown</div>
+                        <div class="info-card-details">
+                            The heart of Bend with walkable streets, boutique shops, restaurants, and breweries. Ideal for guests who want to be in the center of the action with easy access to nightlife and dining.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Old Mill District</div>
+                        <div class="info-card-details">
+                            A vibrant neighborhood along the Deschutes River featuring shopping, dining, and entertainment. Great location with river trail access and modern amenities.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Tetherow</div>
+                        <div class="info-card-details">
+                            An upscale resort community with golf course views, mountain scenery, and close proximity to mountain biking trails. Visit their website for rental options in this peaceful, luxury setting.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">NW Crossing</div>
+                        <div class="info-card-details">
+                            A family-friendly master-planned community with parks, trails, and a neighborhood village. Perfect for guests seeking a quiet residential area with outdoor space.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">River West</div>
+                        <div class="info-card-details">
+                            An older, charming part of town with character and walkable access to restaurants. Great option for guests who appreciate established neighborhoods with convenient dining nearby.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Box Factory</div>
+                        <div class="info-card-details">
+                            A trendy area with easy access to food trucks, breweries, and local eateries. Perfect for food lovers who want to be near the action.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- WHERE TO EAT SECTION -->
+        <div class="section">
+            <h2 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 36px; color: #2d4a2d; text-align: center; margin-bottom: 15px; font-style: italic;">
+                <span>Where to Eat</span>
+            </h2>
+            <div class="decorative-line"></div>
+            <div>
+            <p class="section-subtitle">Here are our favorite spots organized by neighborhood.</p>
+            
+            <div style="margin-bottom: 50px;">
+                <h3 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 26px; color: #2d4a2d; margin-bottom: 20px; font-style: italic;">Box Factory</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-title">Podski</div>
+                        <div class="info-card-details">
+                            Our go-to food trucks here are: Toasty (vegan crunchwraps are bomb), Cotto (Italian street food with amazing porchetta and chicken parm sandwiches), and Americana (cheap and cheerful burgers).
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Valentine's Deli</div>
+                        <div class="info-card-details">
+                            Lannee is addicted to their Italian sandwich! Best deli in town with limited hours of operation, so plan accordingly.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">River Pig</div>
+                        <div class="info-card-details">
+                            Sports bar with good food that also serves Papi Chulo's menu next door. Great casual spot to catch a game.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-bottom: 50px;">
+                <h3 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 26px; color: #2d4a2d; margin-bottom: 20px; font-style: italic;">Downtown</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-title">Bos Taurus</div>
+                        <div class="info-card-details">
+                            $$ - Quality ingredients and a unique dining experience. Perfect for a special evening out.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Salute</div>
+                        <div class="info-card-details">
+                            Old school Italian with classic dishes and warm atmosphere.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Ken's Artisan Pizza</div>
+                        <div class="info-card-details">
+                            World renowned thin crust pizzas that are worth the wait.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Sintra</div>
+                        <div class="info-card-details">
+                            Portuguese brunch food that will start your day off right.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Thump Coffee</div>
+                        <div class="info-card-details">
+                            Excellent coffee spot for your morning caffeine fix.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Wild Rose</div>
+                        <div class="info-card-details">
+                            Northern Thai food with authentic flavors and dishes.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-bottom: 50px;">
+                <h3 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 26px; color: #2d4a2d; margin-bottom: 20px; font-style: italic;">River West</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-title">Ariana</div>
+                        <div class="info-card-details">
+                            $$ - Tasting menu with quality ingredients. Need advance reservation for this special dining experience.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Bosa</div>
+                        <div class="info-card-details">
+                            Quality handmade pasta. Need advance reservation.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Blue Eyes Burger</div>
+                        <div class="info-card-details">
+                            Our go-to locally sourced smash burger spot. Simple, delicious, and satisfying.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Hawkeye and Huckleberry</div>
+                        <div class="info-card-details">
+                            Vibes are IG worthy! Great for steaks and drinks.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-bottom: 50px;">
+                <h3 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 26px; color: #2d4a2d; margin-bottom: 20px; font-style: italic;">NW Crossing</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-title">RBC</div>
+                        <div class="info-card-details">
+                            Modern steakhouse that sources local and quality ingredients.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Portello</div>
+                        <div class="info-card-details">
+                            Wine spot perfect for a relaxed evening with appetizers and a good selection of drinks.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Sparrow Bakery</div>
+                        <div class="info-card-details">
+                            The ocean roll is a pastry unique to Bend - Piotr and his parents are obsessed with them!
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Sebastian's Seafood</div>
+                        <div class="info-card-details">
+                            Located in a cool food court setting with fresh seafood options.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-bottom: 50px;">
+                <h3 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 26px; color: #2d4a2d; margin-bottom: 20px; font-style: italic;">Old Mill</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-title">Lady Bird</div>
+                        <div class="info-card-details">
+                            Tapas style dining right by the river. We love the bone marrow dish and pork chop!
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">M's Bakery</div>
+                        <div class="info-card-details">
+                            Sweet treats and baked goods to satisfy your cravings.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Sisters Coffee</div>
+                        <div class="info-card-details">
+                            Local coffee roaster with excellent brews and cozy atmosphere. Grab a cup and walk across the road to the river for a stroll.
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-card-title">Monkless</div>
+                        <div class="info-card-details">
+                            Outdoor seating has views of the river - perfect for a scenic meal.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h3 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 26px; color: #2d4a2d; margin-bottom: 20px; font-style: italic;">Other Spots</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-title">On Tap</div>
+                        <div class="info-card-details">
+                            A food truck lot on the NW suburban side of Bend. Good family and dog-friendly spot with variety.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        
+        <!-- THINGS TO DO SECTION -->
+        <div class="section">
+            <h2 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 36px; color: #2d4a2d; text-align: center; margin-bottom: 15px; font-style: italic;">
+                <span>Things to Do</span>
+            </h2>
+            <div class="decorative-line"></div>
+            <div>
+            <p class="section-subtitle">Make the most of your visit to Bend with these unforgettable experiences and attractions.</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-card-title">Mt. Bachelor Skiing &amp; Snowboarding</div>
+                    <div class="info-card-details">
+                        Catch the closing weekend of the ski season at Mt. Bachelor! Enjoy spring skiing and snowboarding with stunning Cascade Mountain views.
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-title">Deschutes River Activities</div>
+                    <div class="info-card-details">
+                        Float, paddle board, or fish the beautiful Deschutes River. Perfect for a relaxing day on the water surrounded by scenic high desert landscape.
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-title">Tumalo Falls Hiking</div>
+                    <div class="info-card-details">
+                        A spectacular waterfall hike just outside of Bend. The trail offers stunning views of the 97-foot falls and surrounding forest scenery.
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-title">Mountain Biking</div>
+                    <div class="info-card-details">
+                        Bend is a mountain biking paradise with world-class trails for all skill levels. Explore the extensive trail systems through volcanic landscapes and ponderosa pine forests.
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-title">Golfing</div>
+                    <div class="info-card-details">
+                        Enjoy championship golf courses with stunning mountain backdrops. Several courses in the area offer beautiful layouts and excellent conditions.
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-title">Ziplining at Mt. Bachelor</div>
+                    <div class="info-card-details">
+                        Soar through the treetops on an exhilarating zipline adventure at Mt. Bachelor. Experience the forest from a thrilling new perspective.
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-title">Pilot Butte Scenic Views</div>
+                    <div class="info-card-details">
+                        Hike or drive to the summit of Pilot Butte for panoramic 360-degree views of Bend and the Cascade Mountains. Perfect for sunrise or sunset.
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-title">Bend Ale Trail</div>
+                    <div class="info-card-details">
+                        Explore Bend's famous craft brewery scene with over 30 breweries. Get your passport stamped and enjoy local brews.
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        
+        <!-- GIFTS SECTION -->
+        <div class="section">
+            <div class="floral-corner bottom-right"></div>
+            <h2 style="font-family: &#39;Cormorant Garamond&#39;, serif; font-size: 36px; color: #2d4a2d; text-align: center; margin-bottom: 15px; font-style: italic;">Gifts</h2>
+            <div class="decorative-line"></div>
+            <p style="text-align: center; font-size: 15px; color: #3d5a3d; line-height: 1.8; max-width: 600px; margin: 0 auto 30px;">
+                We have built up our life and family over the past decade and have been blessed with the people and things that enrich our lives. <br><br>Gifts are not expected, but if you are inclined to give a gift, please consider contributing to Zen's future by the below methods:
+            </p>
+            
+            <div style="display: flex; flex-direction: column; gap: 20px; align-items: center; margin-top: 30px;">
+                <a href="https://venmo.com/lanneeek" target="_blank" style="display: inline-block; padding: 14px 35px; background: linear-gradient(135deg, #4a6b4a 0%, #3d5a3d 100%); color: #fefdfb; text-decoration: none; border-radius: 30px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(61, 90, 61, 0.3);">Venmo @lanneeek</a>
+                
+                <a href="https://www.zellepay.com/" target="_blank" style="display: inline-block; padding: 14px 35px; background: linear-gradient(135deg, #4a6b4a 0%, #3d5a3d 100%); color: #fefdfb; text-decoration: none; border-radius: 30px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(61, 90, 61, 0.3);">Zelle: 714-933-5231</a>
+            </div>
+        </div>
+    </div>
+
+</body></html>
